@@ -1,4 +1,5 @@
 **Core Features **
+
 - **Dual-Character Gameplay:** you are able to switch between the characters in different levels as they have different skill sets and mechanics which will be able to overcome challenges.  
 - **Engaging Platforming:** Run, jump, and dodge through side-scrolling levels.  
 

@@ -18,3 +18,11 @@ The story is set in the mountains outside a futuristic city. One of Chik's exper
 Chik: Armed with scientific tools such as grappling hooks, EMP grenades, and environmental sensors, Chik excels at solving complex puzzles and disabling security systems.
 
 Wiz: With unmatched mobility and AI-driven precision, Wiz is the perfect companion for tackling high-speed platforming challenges and interfacing with advanced technology.
+
+**Opposition** 
+
+The rogue AI has unleashed a variety of enemies and hazards, including:  
+- Drone Swarms  
+- Electrified Platforms  
+- Security Turrets  
+

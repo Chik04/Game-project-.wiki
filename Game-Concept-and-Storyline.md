@@ -12,7 +12,7 @@
 The Kingdom is under siege by dragons, led by the fearsome **wiz**. As their palace burns, **Chik** sets out his quests defeat and restore peace. Along the way, he faces numerous challenges, including mini-dragons, environmental traps.  
 
 
-**Characters: Chik and Wiz**
+**Characters: knight**
 
 Chik: Chik the knight is a young and adventurous. his has sword which had been passed from his fallen farther.
 

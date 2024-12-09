@@ -19,12 +19,12 @@ Chik: Chik the knight is young and adventurous. his has sword which had been pas
 
 **Story Progression **
  
-1. **the attack**  
+1. the attack 
    - you start outside the castle you must get round the burring wood and dragons fireball and avoiding collapsing walls.  
 
-2. **: The Forest**  
+2. The Forest
    - Venture through an enchanted forest with animal, traps you have slay or avoid.
 
-3. **The Lair **  
+3. The Lair   
    - Face the ultimate challenge in the mountains, culminating in a boss battle.  
 

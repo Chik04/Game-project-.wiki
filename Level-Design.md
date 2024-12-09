@@ -1,2 +1,2 @@
 **sketches**
-![](https://mail.google.com/mail/u/1?ui=2&ik=4b7fff4bba&attid=0.1&permmsgid=msg-f:1817925546206864114&th=193a91a709c4a2f2&view=att&disp=inline&realattid=B35FD7FA-73AA-41F3-9EF9-501704BF7D87&zw)
+[Note Dec 9, 2024.pdf](https://github.com/user-attachments/files/18055324/Note.Dec.9.2024.pdf)

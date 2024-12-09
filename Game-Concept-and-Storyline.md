@@ -14,14 +14,15 @@ The Kingdom is under siege by dragons, led by the fearsome **wiz**. As their pal
 
 **Characters: knight**
 
-Chik: Chik the knight is a young and adventurous. his has sword which had been passed from his fallen farther.
+Chik: Chik the knight is young and adventurous. his has sword which had been passed from his fallen farther.
 
 
-Story Progression  
+**Story Progression **
+ 
 1. **the attack**  
    - you start outside the castle you must get round the burring wood and dragons fireball and avoiding collapsing walls.  
 
-2.**: The Forest**  
+2. **: The Forest**  
    - Venture through an enchanted forest with animal, traps you have slay or avoid.
 
 3. **The Lair **  

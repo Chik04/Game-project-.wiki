@@ -14,10 +14,7 @@ this is our first concept for our game.
 - Location: A dark, enchanted forest.  
 - Features: Wyverns, spiked pits, and falling logs.  
 
-## Act 3: The Bridge of Valor  
-- Location: A precarious bridge above a deep ravine.  
-- Features: Crumbling platforms, flying dragons launching fireballs.  
 
-## Act 4: The Lair of Draklith  
+## Act 3: The Lair of Draklith  
 - Location: The fiery Crimson Peaks.  
 - Features: Lava flows, aggressive mini-dragons, and a multi-phase boss fight.  

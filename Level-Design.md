@@ -11,8 +11,8 @@ This is the first concept for our game.
 # Level Design  
 
 ## Act 1: THE ATTACK  
-- Location: Outside the Burring palace where smoke fills the sky and there are dragons swarming the palace.  
-- Features:  mini-dragons, and collectibles like shield.  
+- Location: Outside the Burring palace, smoke fills the sky and dragons are swarming the palace.  
+- Features:  mini-dragons, and collectables like shields.  
 
 ## Act 2: The Forest   
 - Location: A dark green forest leading to the lair with allot of vegetation.  
@@ -20,5 +20,5 @@ This is the first concept for our game.
 
 
 ## Act 3: The Lair   
-- Location: a dark .  
+- Location: a dark night located at the dragons lair .  
 - Features: Lava flows, aggressive mini-dragons, and a multi-phase boss fight.  

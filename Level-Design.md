@@ -1,6 +1,6 @@
 # sketches
 this is our first concept for our game. 
-[Note Dec 9, 2024.pdf](https://github.com/user-attachments/files/18055324/Note.Dec.9.2024.pdf)
+[FIRST GAME IDEA SKETCH.pdf](https://github.com/user-attachments/files/18055324/Note.Dec.9.2024.pdf)
 
 
 

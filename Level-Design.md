@@ -1,12 +1,11 @@
 # sketches
 This is the first concept for our game.
- 
-[THE ATTACK.pdf](https://github.com/user-attachments/files/18055324/Note.Dec.9.2024.pdf)
-[THE FOREST.pdf](https://github.com/user-attachments/files/18076667/Note.Dec.10.2024.2.pdf)
-[THE LAIR.pdf](https://github.com/user-attachments/files/18076663/Note.Dec.10.2024.pdf)
 
+![Note Dec 9 2024 (4)](https://github.com/user-attachments/assets/1b0ac658-9981-483e-9806-d17bacebf498)
 
+![Note Dec 10, 2024 (2) (1)](https://github.com/user-attachments/assets/3fee0a72-19ae-44a9-8924-0acc7719d885)
 
+![Note Dec 10, 2024 (1)](https://github.com/user-attachments/assets/a90a8b2a-7b5f-4d86-9207-d582330c6866)
 
 # Level Design  
 

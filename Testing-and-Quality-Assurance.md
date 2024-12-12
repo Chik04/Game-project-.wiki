@@ -2,18 +2,18 @@
 
 ## Testing Methods  
 1. **Unit Testing:**  
-   - Verify individual mechanics like character movement and item collection.  
-2. **Black-Box Testing:**  
-   - Test gameplay features without looking at the underlying code.  
+   We Verified the individual mechanics, such as character movement, item collection for health and potions, and the fireball technique.  
 
 ## Test Cases  
 | Feature            | Expected Result              | Actual Result                | Status |
 |---------------------|------------------------------|------------------------------|--------|
-| Health System       | Decreases when hit           | Works as expected            | Pass   |
-| Enemy AI            | Attacks when in range        | Fires too often              | Fail   |
+| Health System       | Decreases when hit and hits traps         | Works as expected            | Pass   |
+| Enemy AI            | Attacks when in range        | the fire doesn't always work              | Fail   |
 
 ## Bug Log  
 | Bug Description                  | Resolution         |
 |----------------------------------|--------------------|
 | Collision detection on walls     | Adjusted hitboxes  |
-| Lava rising too quickly          | Reduced speed      |
+| not respawning after death       | code fixed         |
+| game crashes Becuase the files were to big | save the game all the time |
+| player phasing through walls     | made object ridged |
